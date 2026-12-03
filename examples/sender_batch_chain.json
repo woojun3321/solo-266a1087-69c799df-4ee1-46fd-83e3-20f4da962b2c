@@ -1,0 +1,9 @@
+{
+  "batch_id": "S2",
+  "connection_id": "demo-conn-2",
+  "side": "sender",
+  "packets": [
+    {"t_ms": 1100, "seq": 1000, "payload_len": 100, "retransmission": false},
+    {"t_ms": 1200, "seq": 1100, "payload_len": 100, "retransmission": false}
+  ]
+}

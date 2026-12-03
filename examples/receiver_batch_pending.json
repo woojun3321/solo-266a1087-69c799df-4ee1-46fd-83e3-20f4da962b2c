@@ -1,0 +1,11 @@
+{
+  "batch_id": "RB1",
+  "connection_id": "demo-conn-2",
+  "side": "receiver",
+  "alignment": "auto",
+  "packets": [
+    {"t_ms": 1300, "seq": 4294968296, "payload_len": 100, "packet_tag": "g1"},
+    {"t_ms": 1301, "seq": 4294968396, "payload_len": 100, "packet_tag": "g2"}
+  ],
+  "coverage_periods": []
+}
