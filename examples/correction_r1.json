@@ -1,0 +1,9 @@
+{
+  "packets": [
+    {"t_ms": 1300, "seq": 9000, "payload_len": 100}
+  ],
+  "coverage_periods": [
+    {"start_ms": 1000, "end_ms": 1400},
+    {"start_ms": 1400, "end_ms": 2000}
+  ]
+}

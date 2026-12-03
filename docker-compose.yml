@@ -1,0 +1,15 @@
+services:
+  tcp-audit:
+    build: .
+    image: tcp-audit:latest
+    container_name: tcp-audit
+    ports:
+      - "8000:8000"
+    volumes:
+      - tcp_audit_data:/data
+    environment:
+      TCP_AUDIT_DB: /data/tcp_audit.db
+    restart: unless-stopped
+
+volumes:
+  tcp_audit_data:

@@ -1,0 +1,9 @@
+{
+  "batch_id": "R2",
+  "connection_id": "demo-conn-1",
+  "side": "receiver",
+  "packets": [
+    {"t_ms": 1500, "seq": 9100, "payload_len": 200}
+  ],
+  "coverage_periods": []
+}
